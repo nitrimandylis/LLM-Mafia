@@ -1,0 +1,1502 @@
+{
+ "events": [
+  {
+   "type": "game_start",
+   "players": [
+    {
+     "name": "RICO",
+     "seat": 0,
+     "color": "#7cc4ff",
+     "model": "haiku-5.5",
+     "role": "Villager"
+    },
+    {
+     "name": "ARIA",
+     "seat": 1,
+     "color": "#ff9a9a",
+     "model": "sonnet-5.5",
+     "role": "Villager"
+    },
+    {
+     "name": "SAGE",
+     "seat": 2,
+     "color": "#b9f6ca",
+     "model": "opus-5.5",
+     "role": "Mafia"
+    },
+    {
+     "name": "HOLMES",
+     "seat": 3,
+     "color": "#ffd180",
+     "model": "haiku-5.5",
+     "role": "Villager"
+    },
+    {
+     "name": "MARSHAL",
+     "seat": 4,
+     "color": "#ce93d8",
+     "model": "sonnet-5.5",
+     "role": "Doctor"
+    },
+    {
+     "name": "SOCRATES",
+     "seat": 5,
+     "color": "#80deea",
+     "model": "opus-5.5",
+     "role": "Villager"
+    },
+    {
+     "name": "DR. VANCE",
+     "seat": 6,
+     "color": "#ffab91",
+     "model": "haiku-5.5",
+     "role": "Mafia"
+    },
+    {
+     "name": "PIP",
+     "seat": 7,
+     "color": "#c5e1a5",
+     "model": "sonnet-5.5",
+     "role": "Mafia"
+    },
+    {
+     "name": "CHEN",
+     "seat": 8,
+     "color": "#f48fb1",
+     "model": "opus-5.5",
+     "role": "Detective"
+    },
+    {
+     "name": "AMBASSADOR SILVA",
+     "seat": 9,
+     "color": "#9fa8da",
+     "model": "haiku-5.5",
+     "role": "Villager"
+    }
+   ],
+   "player_count": 10,
+   "provider": "claude"
+  },
+  {
+   "type": "phase",
+   "day": 1,
+   "phase": "day"
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "text": "SAGE, I'd like to hear why you chose to open with the particular opinion you did on this first day, and what you think would make a fair vote look like today."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "text": "ARIA, I want to hear you explain, with specifics, what concrete reasoning led you to your first read on the other players, since on Day 1 we have no data yet and I'd like to see whether your suspicions rest on evidence or instinct."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "CHEN",
+   "text": "RICO, I'd like to start my file on you: once the discussion gets going, tell us who you'd vote for today and the specific reason behind it, so I have a firm position to check against your later votes."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "SOCRATES",
+   "text": "HOLMES, I would like to hear who you would vote for today if you had to choose this moment, and the reasoning behind it, because I suspect the first person to commit reveals more than all of us who merely ask questions."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "ARIA",
+   "text": "SAGE, I'd like to hear how you plan to approach today's vote, since nobody has anything concrete yet and I want to see whether you lean toward a reasoned process or just following the crowd."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "HOLMES",
+   "text": "MARSHAL, I want to hear how you would weigh your own early opinions against the votes you cast, since a clear reason for each choice will show us whether you are reasoning from evidence or from instinct."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "MARSHAL",
+   "text": "I'd like to probe DR. VANCE, and I want to hear him lay out a clear procedure for how he thinks today's vote should be run, including what standard of evidence he would need before he commits his own vote."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "PIP",
+   "text": "Um, maybe HOLMES? I'm not sure, but I'd like to hear how you'd decide who to vote for today when nobody has done anything yet, because I really don't know how to start."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "RICO",
+   "text": "HOLMES, you jumped straight to asking RICO for a vote, so I want you to name who you'd actually pick and why, not just demand that from everyone else."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "SAGE",
+   "text": "AMBASSADOR SILVA, before I lay out my own reasoning, I'd like you to name the one player you'd vote for right now and the specific thing that would change your mind, so we both have a firm position on record to check against later."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "HOLMES",
+   "text": "HOLMES, SOCRATES asked you directly to name who you'd vote for and why, and your very next statement was a question to MARSHAL that named nobody, so who is your vote right now and what is the reason behind it?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "SAGE",
+   "text": "My current vote is SAGE, because SAGE answered AMBASSADOR SILVA's direct question with a demand rather than a choice, and then used my own missing vote against me. I'll revise if SAGE gives a concrete reason that doesn't simply redirect the question."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "HOLMES",
+   "text": "HOLMES, I asked you first for a name and you answered with a question to MARSHAL, then only committed once SAGE pressed you, and the name you chose was SAGE himself, so tell me: would SAGE be your vote right now if he had never pointed out your silence?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "SOCRATES",
+   "text": "SOCRATES, fair challenge: I can't cleanly separate the two, since SAGE's pressing prompted my commitment, but my reason for choosing SAGE was his reply to AMBASSADOR SILVA, which was a demand rather than a choice. If SAGE gives a concrete vote with a reason, I'll weigh it against that."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "PIP",
+   "text": "PIP, by procedure each player gets a chance to answer concerns on record, so I'll ask you directly: you named HOLMES but admitted you don't know how to start, so what specific thing, however small, made HOLMES your first pick over anyone else?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "PIP",
+   "target": "MARSHAL",
+   "text": "Um, honestly, I'm not sure it was anything big? HOLMES just seemed to be asked the most questions by other people, SOCRATES and RICO both pressed him, so I picked him to see how he'd answer, but I could be wrong about that."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, when I asked SAGE about his approach you stayed out of it, and when you asked me for my reasoning you never named anyone yourself, so who is your vote right now and what is the one specific thing behind it?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "ARIA",
+   "text": "My vote is HOLMES, because he has stated a vote for SAGE based on a single exchange, and I want to see whether his reasoning holds up when tested against the next few statements. I'll revise if he gives a concrete, checkable reason that goes beyond pressing other players."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you have pressed HOLMES hard on his commitments, so who among the living do you most suspect right now, and what specific action of theirs makes you think so?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "AMBASSADOR SILVA",
+   "text": "HOLMES remains my strongest suspicion, because when asked for a name he deflected to MARSHAL, and when finally cornered he chose the very person who had cornered him, which looks more like retaliation than reasoning. But I would ask you, AMBASSADOR SILVA, the same question SAGE put to you: who is your name, and why have you only asked so far?"
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "PIP",
+   "target": "ARIA",
+   "text": "ARIA, um, I'm not sure, but you asked SAGE about his approach and then asked DR. VANCE for a vote, and you haven't said who you'd pick yourself, so who is your vote right now and what is the one thing behind it?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "PIP",
+   "text": "PIP, fair point, I'd been asking more than answering. My vote right now is HOLMES, because he named SAGE only after being pressed and admitted he can't separate his reason from the pressure, which is thin for a first commitment. I'll move off him if he gives a reason that stands on its own."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "RICO",
+   "target": "MARSHAL",
+   "text": "MARSHAL, when PIP asked you directly what procedure you'd use, you turned it back on PIP instead of answering, so what exactly is your standard of evidence before you commit a vote?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "RICO",
+   "text": "RICO, fair correction on the record: my standard is that I commit a vote only on observable actions, meaning a contradiction, a dodged direct question, or a vote that shifts without explanation, and never on tone alone. Right now my lean is HOLMES, because he named SAGE only after being pressed and admitted he couldn't separate his reason from that pressure, but I'll revise if his next answers stand on their own."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "CHEN",
+   "text": "CHEN, you've been asking everyone for commitments without giving one yourself, so which player do you most suspect right now, and what specific action of theirs drives that?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "DR. VANCE",
+   "text": "My strongest suspicion is MARSHAL, whose HOLMES lean repeated ARIA's reasoning almost word for word just one turn later instead of offering anything of his own. The pile on HOLMES worries me: four of you are condemning him for honestly admitting SAGE's pressure prompted his answer, and that candor reads more like town than a dodge."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "MARSHAL",
+   "text": "MARSHAL, setting aside the HOLMES lean you borrowed from ARIA, who do you most suspect on your own reasoning, and what specific action of theirs put them at the top of your list?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "CHEN",
+   "text": "On my own reasoning, my top suspicion is AMBASSADOR SILVA, because SILVA has only asked questions so far and has not answered SAGE's direct request for a vote and a reason. That's a dodged direct question, which is one of the observable actions I said I'd act on. I'll revise if SILVA commits to a name and a reason this round."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "SAGE",
+   "text": "SAGE, you named me as your vote only after AMBASSADOR SILVA pressed you, and then you answered my reasoning with a demand instead of a reason of your own. Why should the town treat your reply as a real defense rather than a deflection, and what specific action of yours shows you are not the one hiding behind the pressure?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "HOLMES",
+   "text": "HOLMES, that's inaccurate: I never named you as my vote; my second statement was a question about why you answered SOCRATES's request with a question to MARSHAL. Here is my concrete position: my vote is HOLMES, because you dodged SOCRATES's direct request, then named the person who pointed that out, and have now misquoted my words to justify it."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "CHEN",
+   "text": "CHEN, you said your lean on MARSHAL rests on his repeating ARIA's reasoning, so which of your own votes so far has been based on something other than another player's argument, and what was that reason?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "HOLMES",
+   "text": "HOLMES, no votes have been cast yet, but my MARSHAL read is my own: I noticed he dropped a HOLMES lean that mirrored ARIA's reasoning, then switched to SILVA only after I pushed him. My vote stays on MARSHAL, and SAGE's quick move onto you has gone into my file as well, since he's now repeating the same reasoning four others already used."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you've pressed HOLMES hard and now named him as your strongest suspicion, yet you haven't explained why a player who answered a question with a question is more suspect than one who turned that same question back on you. Mes amis, \u00e9coutez: how does your pressure on HOLMES differ from the pressure you're now facing?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "AMBASSADOR SILVA",
+   "text": "The difference, AMBASSADOR SILVA, is that when you asked me I gave you a name and a reason at once, while HOLMES answered my question by turning to MARSHAL and named someone only after SAGE pressed him. And notice that you have now asked me twice while still giving nobody a name yourself, so whose silence should the town really be examining?"
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "RICO",
+   "text": "RICO, you have pressed HOLMES and MARSHAL for commitments, yet you have not explained why your own demands should be held to a lower standard. Across the discussion, you have made three challenges and recorded zero concrete votes, so which specific action of yours would you accept as evidence against you?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "RICO",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, fair hit, and I'll own it: my challenges have been loud but empty. If I'm caught hiding behind pressure without naming a vote with a reason by the next round, count that as evidence against me."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "PIP",
+   "target": "MARSHAL",
+   "text": "MARSHAL, um, I'm not sure, but you first leaned on HOLMES using almost the same reasoning as ARIA and then switched to SILVA only after CHEN pushed you, so can you explain why you changed and which one is really your pick?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "PIP",
+   "text": "PIP, fair question. CHEN asked for my own reasoning rather than ARIA's, so I gave the one I could stand behind, which is SILVA's dodge of SAGE's direct request, and that is my real pick for now. I did lean on HOLMES earlier, but I'm dropping it because the pile-on there was already heavy and I'd rather stand on an observed dodge than on a borrowed read."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "RICO",
+   "text": "RICO, you owned that your challenges were empty, so who do you most suspect right now, and what specific action of theirs puts them at the top of your list?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "RICO",
+   "target": "ARIA",
+   "text": "SOCRATES is my top suspect because he keeps pressing HOLMES and then turned around and demanded a name from AMBASSADOR SILVA, which reads like a quick deflection to me. ARIA, I'd like to see you name your own target next, since you've been asking questions for two rounds too."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "SAGE",
+   "text": "SAGE, you corrected HOLMES by saying you never named him as your vote, then immediately named HOLMES as your vote, so what specific new evidence between those two statements moved you from only asking a question to committing your vote?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "MARSHAL",
+   "text": "The new evidence was HOLMES's own statement to me: he claimed I had named him as my vote after AMBASSADOR SILVA pressed me, when my record shows only a question about his dodge of SOCRATES. A player who misstates the record to justify a retaliatory vote gave me the concrete, checkable action I needed to commit."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "RICO",
+   "target": "MARSHAL",
+   "text": "MARSHAL, you say you're dropping the HOLMES lean because the pile-on was heavy, so who do you most suspect right now and what specific action of theirs makes you think so?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "RICO",
+   "text": "RICO, to correct the record: I dropped the HOLMES lean because I'd rather stand on an observed action than a borrowed read, and my top suspicion remains AMBASSADOR SILVA, who has asked questions across several rounds without answering SAGE's request or SOCRATES's repeated request for a name and reason. If SILVA commits to a concrete vote this round, I'll revise on the record."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "RICO",
+   "text": "RICO, you named me because I asked AMBASSADOR SILVA for a name, yet SAGE asked SILVA the very same thing first, so if asking for a name is the crime, why is SAGE not your suspect, and who do you suspect most once you hold everyone to that same standard?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "RICO",
+   "target": "SOCRATES",
+   "text": "SOCRATES, fair hit, SAGE's request to SILVA was a real question too, so I'll give him a pass for now and not hold him to a vote. My top suspect stays SOCRATES, since he's been stacking pressure on HOLMES and SILVA while dodging the same demands for his own pick."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "PIP",
+   "text": "PIP, your very first statement named HOLMES, and you later said it was because SOCRATES and RICO had pressed him, yet in my record RICO's challenge to HOLMES came right after your pick, so what actually put HOLMES in your sights before that pressure existed, and is he still your vote now?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "PIP",
+   "target": "CHEN",
+   "text": "Um, you're right, I think I mixed up the order. Nothing put HOLMES in my sights before that, it was a nervous first guess just to get something on the table, and I used the pressure later to explain it. I'm not sure, but he's still my vote for now, because his answers to SOCRATES and SAGE still feel thin to me, though I'll change if he gives something solid."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you've named HOLMES twice now, and RICO has since named you, so setting HOLMES aside, who is your second strongest suspicion and what specific recorded action of theirs puts them there?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "SAGE",
+   "text": "My second is RICO, because he named me for asking SILVA for a name, then excused SAGE for asking the exact same thing, and claimed I dodged giving my own pick when I named HOLMES the moment SILVA asked. So I ask the town: if a standard is applied to one player and waived for another, is it a standard at all, or just a convenient reason to point at someone?"
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA should be eliminated today, because SILVA has only asked questions across several rounds and has never committed to a name and reason despite direct requests from SAGE and SOCRATES, which is the dodged-question pattern MARSHAL and others have recorded."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "PIP",
+   "target": "HOLMES",
+   "text": "HOLMES, because he answered SOCRATES's direct request for a name with a question to MARSHAL and only committed to a vote after SAGE pressed him."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA has pressed SOCRATES and SAGE for names several times without ever committing a vote or reason of their own, which is the dodge MARSHAL and SOCRATES both recorded."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "RICO",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA should go today because SILVA has asked SAGE, SOCRATES, and others for names for several rounds but has never committed a vote or reason of their own, which is the dodge MARSHAL and SOCRATES both flagged on record."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, because across several rounds SILVA has only asked questions and never answered SAGE's or SOCRATES's direct requests for a name and a reason, which is a dodged direct question on the record."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "HOLMES",
+   "text": "HOLMES, because he named SAGE only after being pressed, admitted he couldn't separate his reason from that pressure, and then misstated SAGE's record when he claimed SAGE had named him as a vote."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "MARSHAL",
+   "text": "MARSHAL, by his own standard of acting only on observable actions, his lean moved from HOLMES to AMBASSADOR SILVA only after CHEN pushed him, and he admitted he had dropped a read he had borrowed from ARIA."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "HOLMES",
+   "text": "HOLMES, because he dodged my direct request for a name by turning to MARSHAL, then voted for SAGE, the very player who pointed out that dodge, and justified it by claiming SAGE had already named him as a vote, which SAGE's own recorded statements show never happened."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "MARSHAL",
+   "text": "MARSHAL, because he first leaned on HOLMES by echoing ARIA's reasoning almost word for word, then dropped that lean and switched to AMBASSADOR SILVA only after I asked for a read of his own, which looks like a vote shaped by whoever was pushing him rather than by anything he observed."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "HOLMES",
+   "text": "HOLMES should go, because he dodged SOCRATES's direct request for a name by turning to MARSHAL, then voted for the person who pointed that out, and justified it by claiming I had named him as my vote when my record shows only a question."
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "RICO",
+   "target": "AMBASSADOR SILVA"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "HOLMES"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "AMBASSADOR SILVA"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "AMBASSADOR SILVA"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "HOLMES"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "HOLMES"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "AMBASSADOR SILVA"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "CHEN"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "PIP",
+   "target": "HOLMES"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "AMBASSADOR SILVA"
+  },
+  {
+   "type": "elimination",
+   "day": 1,
+   "target": "AMBASSADOR SILVA",
+   "role": "Villager",
+   "tally": {
+    "AMBASSADOR SILVA": 5,
+    "HOLMES": 4,
+    "CHEN": 1
+   }
+  },
+  {
+   "type": "phase",
+   "day": 1,
+   "phase": "night"
+  },
+  {
+   "type": "mafia_chat",
+   "day": 1,
+   "actor": "SAGE",
+   "text": "CHEN, because he is the sharpest record-keeper in town: he has already caught PIP mixing up the order of his HOLMES pick and openly put my quick move onto HOLMES into his file."
+  },
+  {
+   "type": "mafia_chat",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "text": "CHEN. CHEN is the sharpest record-keeper left, has already pressed PIP and MARSHAL on their vote histories, and is the most likely to expose our coordinated pressure on HOLMES and SILVA."
+  },
+  {
+   "type": "mafia_chat",
+   "day": 1,
+   "actor": "PIP",
+   "text": "CHEN, because he's the sharpest record-keeper left, has already caught my order mix-up and flagged SAGE's move onto HOLMES, and he's the likeliest to expose our pressure if he lives."
+  },
+  {
+   "type": "investigation",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "SOCRATES",
+   "result": "INNOCENT"
+  },
+  {
+   "type": "protection",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "SAGE"
+  },
+  {
+   "type": "night_kill",
+   "day": 1,
+   "target": "CHEN",
+   "role": "Detective",
+   "saved": false
+  },
+  {
+   "type": "detective_will",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "SOCRATES",
+   "result": "INNOCENT"
+  },
+  {
+   "type": "phase",
+   "day": 2,
+   "phase": "day"
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "PIP",
+   "text": "Um, maybe? I think? I'm not sure, but RICO never said who he was picking on Day 1 and then his ballot landed on SILVA, who turned out to be a Villager. That feels a little weird to me."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "ARIA",
+   "text": "SOCRATES is cleared by CHEN's notes, so I'm looking elsewhere. MARSHAL named HOLMES as a lean, then voted for SILVA, and RICO never named a pick before putting a vote on SILVA too. MARSHAL, why did you switch away from HOLMES, and RICO, what changed your mind?"
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "SAGE",
+   "text": "SOCRATES is cleared by CHEN's notes, so I'm setting him aside. My eye is on RICO: on Day 1 he never named a suspect during discussion, then quietly put his ballot on AMBASSADOR SILVA, who turned out to be a Villager. A player who stays silent and then votes onto the wagon that eliminates a townsperson is exactly the pattern I'd expect from someone hiding. HOLMES also pushed his vote onto SILVA after spending the day under pressure himself, so RICO, explain what moved you to SILVA when you had offered no reasoning at all, and HOLMES, I want your answer too."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "text": "Using the confirmed Detective result, SOCRATES is now cleared, so I'm dropping them from consideration. Of the remaining players, RICO worries me most: RICO's ballot went to AMBASSADOR SILVA, who was a Villager, and RICO has still named no reasoning or preferred target. ARIA, MARSHAL, and HOLMES each made a reasoned case, which gives us data to test, but RICO offers nothing to check."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "RICO",
+   "text": "PIP, I put my vote on SILVA and I'm not backing down from it, so stop tiptoeing around it. Chen's notes clear SOCRATES, so he's off my list. SAGE is my gut pick because he pressed HOLMES hard on Day 1 and then dragged the whole town onto HOLMES, and I want to hear why."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "MARSHAL",
+   "text": "ARIA, fair procedural question. I leaned HOLMES on the strength of one admission, then decided that was too thin to vote on alone and went with the SILVA bloc, which was a mistake in hindsight since SILVA flipped Villager. Looking at the record now, RICO is my top suspect: he gave no stated pick on Day 1, then put a ballot on SILVA anyway, and I'd like him to answer ARIA's question directly. HOLMES is second, since he voted SILVA while the votes against him were piling up. SOCRATES is cleared by CHEN's notes, so I'm not looking there."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "SOCRATES",
+   "text": "MARSHAL leaned toward HOLMES on Day 1 and then cast his ballot on SILVA, an innocent villager, while RICO named no one in discussion and then quietly joined that same wagon; so I must ask, why would a man abandon his stated reasoning at the very moment it mattered? HOLMES also dropped his vote on SAGE to save himself, which I understand, but ARIA, SAGE and PIP at least held their positions to the end. MARSHAL, what changed your mind between your words and your vote? My suspicion rests most heavily on you, with RICO close behind."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "HOLMES",
+   "text": "If SILVA was a Villager and RICO's only recorded action was a silent ballot on SILVA, then RICO has offered no reasoning for the vote that eliminated a town member. SAGE and ARIA have both pressed RICO today, but SAGE also pushed hard on HOLMES on Day 1, so I want SAGE to explain why RICO's silence is more damning than MARSHAL switching his lean from HOLMES to SILVA. My suspicion is highest on RICO, with SAGE a close second."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "MARSHAL",
+   "text": "MARSHAL, you told ARIA that HOLMES felt too thin to vote on, but you never named a single reason SILVA was any thicker, so what specifically did you see in SILVA on Day 1 that made him the better target, or did you just join whichever wagon looked likely to win?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "SAGE",
+   "text": "SAGE, you're right that I had no deeper reason for SILVA than the bloc forming, and I won't dress it up: I abandoned a thin lead for a crowded wagon, which was poor procedure and I own it. That's why I'm now judging by the record, and RICO's silent ballot still hasn't been explained, while you still owe an answer on why you pushed the HOLMES wagon so hard."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "PIP",
+   "target": "ARIA",
+   "text": "Um, maybe? I think? I'm not sure, but ARIA, you asked MARSHAL and RICO a lot of questions today without ever saying who you'd actually vote for, so who is your pick right now, and why?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "PIP",
+   "text": "Fair question, PIP. My pick right now is RICO: he never named a target on Day 1, put a ballot on SILVA anyway, and today he still hasn't explained why, and the only thing he offered was a gut pick on SAGE. MARSHAL is my second, because he admitted he dropped his own lead to follow a crowded wagon."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "HOLMES",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you point to MARSHAL and RICO today, yet on Day 1 your ballot went to HOLMES, who was only one of several names being pressed, so what specific evidence moved you from HOLMES to the wagons you're now defending against?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "HOLMES",
+   "text": "HOLMES, I voted for you on Day 1 because of your own admission, and nothing has moved me; what changed is that SILVA flipped Villager, so the five ballots that eliminated him, yours, RICO's, MARSHAL's, DR. VANCE's and CHEN's, are now the record worth examining, and since CHEN is dead, the four of you remain. You named SAGE in discussion but your ballot landed on SILVA, so I ask you what I asked MARSHAL: why did your vote leave your stated reasoning at the very moment it mattered?"
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "PIP",
+   "text": "PIP, procedure says a player who has been named should get a chance to answer, so here is yours: you voted HOLMES on Day 1 only because he was being questioned the most, and today you have only pointed at RICO without a reason beyond his silence, so what specific evidence, apart from who was pressed most, makes you confident in either of those reads?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "PIP",
+   "target": "MARSHAL",
+   "text": "Um, honestly? I don't have much more than that, MARSHAL, and I'm not totally sure I'm reading anything right. But RICO's ballot landed on a Villager with no reason ever given, and you admitted you joined that same wagon without one either, so I guess I'm just trying to go by the votes and not by who sounds confident, if that makes sense?"
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "HOLMES",
+   "text": "HOLMES, you told the town on Day 1 that SAGE was your vote, yet your ballot landed on SILVA, and when I asked you why, you answered with another question about my own vote. So I'll ask once more, plainly: what did you see in SILVA, in the moments before the vote closed, that made you abandon SAGE?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "HOLMES",
+   "target": "SOCRATES",
+   "text": "SOCRATES, I'll answer plainly: nothing about SILVA itself moved me. I was under pressure from SAGE and the votes against me, and I joined the wagon forming on SILVA without new evidence, which was a weak choice I should own."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "MARSHAL",
+   "text": "MARSHAL, when SAGE asked what you saw in SILVA, you admitted you just followed the crowd, but you also said HOLMES was too thin to vote on alone, so why did you still name HOLMES as your lean in discussion if you never believed it enough to vote it?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "ARIA",
+   "text": "ARIA, I named HOLMES because his admission was the only concrete thing on the table, and I still think that was a fair lean to state. When I weighed it before the vote, one admission felt too thin to eliminate a player on, and I should have held that position instead of following the SILVA bloc, which is the mistake I've already owned."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "RICO",
+   "target": "SOCRATES",
+   "text": "SOCRATES, when HOLMES asked why your Day 1 ballot went to him, you answered with a list of other people's votes instead of your own reason. Why did you dodge that question?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "RICO",
+   "text": "RICO, I did not dodge: my first words to HOLMES were that I voted for him because of his own admission, and I have not moved from that. But notice what you are doing; you examine my reason while you have still given none for your own ballot on SILVA, so I ask you plainly, what did you see in SILVA?"
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "RICO",
+   "text": "RICO, you have given no reasoned pick, and the data so far shows only one silent ballot on SILVA, so who do you most suspect right now, and what specific evidence points to them?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "RICO",
+   "target": "DR. VANCE",
+   "text": "SAGE is my top suspect, because on Day 1 he pushed HOLMES hard and then pulled the whole town onto HOLMES, and that is the same pressure pattern I see in how he keeps circling me. I'll stand by my ballot on SILVA, but SAGE, why did you keep hammering HOLMES when HOLMES was the one who admitted he was shaky?"
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "HOLMES",
+   "text": "HOLMES, you admitted you joined the SILVA wagon without new evidence, and I'd like to test that claim against the record. Which single piece of Day 1 data, a ballot, a timing pattern, or a statement, would you use to show that SAGE or RICO is more suspicious than you?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "HOLMES",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, the single datum I'd use is RICO's Day 1 ballot on SILVA, which came with no stated reason, while SAGE's ballot on me was at least tied to his own spoken challenge. If that holds, RICO's silent vote is the cleaner anomaly, so I'd put him above SAGE and myself."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "HOLMES",
+   "text": "HOLMES, you opened today naming RICO highest with me a close second, then told DR. VANCE my ballot was at least tied to a spoken challenge while RICO's had none, so with both of those statements on the record, who do you most suspect right now and what specific action of theirs puts them there?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "HOLMES",
+   "target": "SAGE",
+   "text": "SAGE, my top suspect is RICO, because his Day 1 ballot on AMBASSADOR SILVA came with no stated reason, and he has still not explained it even after ARIA and DR. VANCE pressed him. SAGE, I stand by naming you second, since you pressed HOLMES hard on Day 1 and then led the wagon onto SILVA."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "ARIA",
+   "text": "ARIA, you named RICO first and MARSHAL second, yet both of them sat on the very wagon that HOLMES, DR. VANCE and CHEN also joined, so which single player on that SILVA ballot do you most suspect, and what separates their vote from the others beyond mere silence?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "SOCRATES",
+   "text": "RICO is my single pick from that ballot. Everyone else on the SILVA wagon gave some reasoning or owned their mistake when pressed, like MARSHAL and HOLMES did, but RICO has dodged explaining it all day and only deflected onto SAGE, so that's what separates his vote from the rest."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "PIP",
+   "target": "RICO",
+   "text": "RICO, um, maybe? I think? I'm not sure, but can you explain why you stayed quiet about your pick all of Day 1 and then put your ballot on SILVA, and why you're now so sure SAGE is the one to watch?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "RICO",
+   "target": "PIP",
+   "text": "Stayed quiet on Day 1 because I was reading the room, and SILVA's ballot was my gut call, so I'm not walking it back. SAGE is the one to watch because he hammered HOLMES hard and then pulled the whole town onto him, and I've seen that same pressure aimed at me."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you've leaned on MARSHAL and RICO today, but who is your single most suspected player right now, and what specific action of theirs puts them at the top of your list?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "ARIA",
+   "text": "RICO, ARIA: MARSHAL and HOLMES have both owned their SILVA ballots plainly, but RICO calls his vote a gut call he won't walk back, then turns every question toward SAGE or me. When a man refuses to examine his own vote while busily examining everyone else's, I must ask what he is protecting, so RICO is my vote today."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "HOLMES",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you cast your Day 1 ballot on HOLMES because of his admission, yet you have also said SAGE pressed him hardest, so why did you not vote SAGE instead?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "HOLMES",
+   "text": "HOLMES, pressing a suspect hard is no crime; it is how a town searches, and SAGE's pressure was aimed at the very admission I found telling, so why would I punish the questioner rather than weigh the answer? I notice you have now asked three times about my vote, the one ballot CHEN's notes already cleared. What do you hope to find there that RICO's unexplained ballot does not show you more plainly?"
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "RICO",
+   "target": "SAGE",
+   "text": "SAGE, who do you most suspect right now, and what specific action of theirs puts them at the top of your list?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "RICO",
+   "text": "RICO, it's you: on Day 1 you named no suspect, then cast your ballot on AMBASSADOR SILVA, a Villager, and today you've called that a \"gut call you won't walk back\" three separate times without one supporting reason. Instead of explaining it, you've answered every question by pointing at my HOLMES vote, which, per the ballot record, was never on the SILVA wagon that eliminated a townsperson."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you voted HOLMES on Day 1 for his admission and now name RICO as your vote today, so what specific action by RICO outweighs HOLMES's admission enough to move your suspicion off HOLMES?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "MARSHAL",
+   "text": "MARSHAL, HOLMES's admission was a man confessing doubt and he has since owned his SILVA ballot plainly, while RICO cast that same ballot on an innocent and still offers only \"gut\" and deflection toward SAGE and me. Tell me, which is the likelier hiding place for a wolf: the one who examines his own error aloud, or the one who refuses to examine it at all? HOLMES is not cleared in my mind, but RICO's refusal weighs heavier."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "HOLMES",
+   "target": "RICO",
+   "text": "RICO, his Day 1 ballot went to AMBASSADOR SILVA, an innocent Villager, with no reason given then or today, and he has still not explained it despite being pressed by ARIA, DR. VANCE, and SOCRATES."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "RICO",
+   "text": "RICO should be eliminated today, because he cast a Day 1 ballot on SILVA, a Villager, after naming no suspect in discussion, and he has still given no reason for it beyond calling it a \"gut call\" he won't walk back."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "RICO",
+   "text": "RICO, because his Day 1 ballot went onto SILVA, a Villager, with no stated reason, and he has since called it a \"gut call\" he won't walk back while answering every question by pointing at SAGE."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "RICO",
+   "text": "RICO should be eliminated today, because on Day 1 he named no suspect, then put his ballot on AMBASSADOR SILVA, who flipped Villager, and today he has called that a gut call three times without giving a single reason, only pointing back at my HOLMES vote."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "RICO",
+   "text": "RICO, because he cast a silent ballot on SILVA, who flipped Villager, and when pressed all day he offered only \"gut call\" and deflection toward SAGE and me rather than a single reason for that vote."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "PIP",
+   "target": "RICO",
+   "text": "RICO, because his Day 1 ballot went onto AMBASSADOR SILVA, a Villager, with no pick ever stated in discussion, and today he has called it a gut call without giving one reason."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "RICO",
+   "text": "RICO, your ballot on AMBASSADOR SILVA was the only one cast on Day 1 without a stated reason, and you have still not explained it after several direct questions."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "RICO",
+   "target": "SAGE",
+   "text": "SAGE, your Day 1 ballot went to HOLMES and then you pressed the same HOLMES wagon hard, and you still haven't said why you were chasing that admission while I voted SILVA, so you're my pick today."
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "RICO",
+   "target": "SAGE"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "HOLMES",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "PIP",
+   "target": "RICO"
+  },
+  {
+   "type": "elimination",
+   "day": 2,
+   "target": "RICO",
+   "role": "Villager",
+   "tally": {
+    "SAGE": 1,
+    "RICO": 7
+   }
+  },
+  {
+   "type": "phase",
+   "day": 2,
+   "phase": "night"
+  },
+  {
+   "type": "mafia_chat",
+   "day": 2,
+   "actor": "SAGE",
+   "text": "SOCRATES, because CHEN's notes cleared him, so the town will trust whatever he says and he is the voice most likely to organize the remaining votes against one of us, while HOLMES is worth keeping alive as our easiest lynch target."
+  },
+  {
+   "type": "mafia_chat",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "text": "SOCRATES is the strongest kill target because CHEN's notes cleared him, so the town trusts him, and he is the player most likely to organize the remaining votes against us. Eliminating him removes the town's most effective coordinator while HOLMES stays available as a later lynch target."
+  },
+  {
+   "type": "mafia_chat",
+   "day": 2,
+   "actor": "PIP",
+   "text": "SOCRATES, because CHEN's notes cleared him so the town trusts him most, and he is the best organizer of votes against us, while HOLMES stays alive as an easy lynch target."
+  },
+  {
+   "type": "protection",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "SOCRATES"
+  },
+  {
+   "type": "save",
+   "day": 2,
+   "target": "SOCRATES"
+  },
+  {
+   "type": "phase",
+   "day": 3,
+   "phase": "day"
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "PIP",
+   "text": "Um, I'm not sure, but I think MARSHAL might be the most suspicious? MARSHAL admitted he dropped his own lead to join the SILVA vote without real evidence, and then he voted RICO too, so it seems like he just goes along with whatever is happening. HOLMES did the same thing though, so maybe him too? Sorry, I'm probably rambling, but SOCRATES is cleared by CHEN's notes, so it feels like it's one of those two or ARIA, doesn't it?"
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "text": "Going by the record, MARSHAL is my top suspect. MARSHAL first backed HOLMES's wagon, then admitted abandoning that lead to join the SILVA bloc without evidence, and voted RICO on Day 2 with no reasoning given. HOLMES's admission that he could not separate his reasoning from SAGE's pressure is a close second, but MARSHAL has the clearer pattern of switching targets without data. ARIA's votes have tracked the majority so far, and SOCRATES is cleared by CHEN's notes, so I would not weight either heavily."
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "ARIA",
+   "text": "My top suspect is MARSHAL. He admitted he dropped his own lead on Day 1 to join the SILVA bloc without real evidence, and then he piled onto RICO on Day 2 just as easily. HOLMES is close behind for the same SILVA vote and the same lack of reasoning, and DR. VANCE also sat in that bloc, so I want to hear why each of you moved. SAGE pushed hard on HOLMES early, but SAGE's reasoning was at least stated out loud, which is more than I can say for the SILVA voters."
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "SOCRATES",
+   "text": "Two innocent villagers are gone, and the only bloc that delivered both is the Day 1 SILVA vote: HOLMES, MARSHAL and DR. VANCE all named HOLMES as their lead yet slid onto SILVA without evidence, and then all three happily joined the pile on RICO. Why would DR. VANCE name HOLMES as his lean and then abandon it at the moment of the vote, the same move MARSHAL admitted to? My suspicion is highest on MARSHAL, with DR. VANCE close behind, and I'd ask both of them what actually changed their minds that day."
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "MARSHAL",
+   "text": "Procedurally, let's work from the record: SOCRATES is cleared by CHEN's notes and the Mafia tried to kill him anyway, so the Mafia are among ARIA, SAGE, HOLMES, DR. VANCE and PIP, and I'm not counting myself. My top suspect is SAGE, who started the Day 1 HOLMES wagon with a demand-versus-choice trap and then joined the RICO vote after RICO, a Villager, had named SAGE as his top suspect. ARIA is second, since she followed SAGE onto HOLMES on Day 1 and then called for RICO on Day 2, so I want both to state their reasoning in order, starting with SAGE."
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "SAGE",
+   "text": "I agree with DR. VANCE and PIP that MARSHAL is the strongest suspect. On Day 1 MARSHAL named HOLMES as his lean, then cast his ballot on SILVA, who turned out to be a Villager, and on Day 2 he admitted he had no real evidence for that switch before quietly joining the RICO vote, which also hit a Villager. HOLMES made a similar Day 1 switch and is my second pick, but MARSHAL has now helped eliminate two innocents without ever explaining a vote, so I'm voting MARSHAL unless he can tell us exactly what changed his mind on Day 1."
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "HOLMES",
+   "text": "SOCRATES was the night target, so the Mafia are not hunting their own, which clears SOCRATES and leaves SAGE and ARIA as the strongest suspects among the four who pushed HOLMES on Day 1. SAGE opened that pressure, and RICO named SAGE as his top suspect before dying, so SAGE is my highest suspicion. ARIA also voted HOLMES on Day 1 but then backed RICO on Day 2, so she ranks second, and MARSHAL ranks third because he dropped his own lead to join the SILVA bloc and then followed RICO without evidence. DR. VANCE's votes on SILVA and RICO both matched the town's majority, so I see no reason to suspect him now."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "SAGE",
+   "text": "SAGE, RICO named you as his top suspect on Day 2 and you answered by voting him out rather than by rebutting his case, and today MARSHAL and HOLMES have both put you at the top of their lists, yet your reply was simply to repeat the case against MARSHAL. So what, in your own words, was wrong with RICO's reasoning about your Day 1 push on HOLMES, given that RICO turned out to be a Villager?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "SOCRATES",
+   "text": "RICO's case was that I \"pushed the HOLMES wagon,\" but that wagon never eliminated anyone, since HOLMES is alive and I gave my reasoning out loud, while the bloc that actually killed Villager SILVA was RICO himself, HOLMES, MARSHAL and DR. VANCE. RICO never explained his own SILVA ballot, so naming me looked like deflection rather than evidence, and being wrong about him doesn't make his read on me any stronger than MARSHAL's still-unexplained Day 1 switch."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "MARSHAL",
+   "text": "MARSHAL, SOCRATES asked you directly what changed your mind between naming HOLMES as your lean on Day 1 and casting your ballot on SILVA, and your only reply was to strike yourself off the suspect list with \"I'm not counting myself\" and demand that I explain myself first. So what exactly moved your vote from HOLMES to SILVA that day?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "MARSHAL",
+   "target": "SAGE",
+   "text": "Fair question, SAGE: I moved because SILVA had dodged committing to a vote and the bloc was forming. I admitted on Day 2 that this was a weak reason, and I hold to that admission instead of inventing a better one now. That doesn't answer yours, though. You still haven't said why you voted RICO right after he named you, so please take that in order next."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you have been the most measured voice at this table, so based on the record so far, who do you most suspect and what specific vote or statement convinced you?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, I asked you directly why you named HOLMES as your lean on Day 1 and then voted SILVA, and instead of answering you turned a compliment into a question back at me, so you've now replaced MARSHAL at the top of my list. MARSHAL at least admitted his switch was weak, and I'd rather hear your reason than your praise."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "PIP",
+   "target": "HOLMES",
+   "text": "Um, HOLMES, I'm not sure, but you said SOCRATES being the night target clears him, and you ranked SAGE first and ARIA second, yet you said you see no reason to suspect DR. VANCE even though he voted SILVA with you on Day 1, so why is he the one you let off the hook?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "HOLMES",
+   "target": "PIP",
+   "text": "HOLMES here: DR. VANCE is not off the hook, PIP, but my Day 1 vote on SILVA and his are the same kind of ballot, so I reasoned from the record, and DR. VANCE's later votes matched the town majority, which I weighed more heavily than his early bloc vote. I'll grant that this is a weaker basis than I'd like, and I'd welcome him explaining his Day 1 switch from HOLMES to SILVA."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "HOLMES",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, you have been named by SOCRATES and PIP for sitting in the SILVA bloc on Day 1 and then voting with the majority on Day 2, so why did you switch from naming HOLMES as your lean to voting SILVA, and what evidence moved you?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "HOLMES",
+   "text": "I'm DR. VANCE, and I'll answer on the record: I did not switch from HOLMES to SILVA on evidence, and my Day 1 ballot on SILVA was a bloc-following choice I can't defend with data, which is the same weakness MARSHAL admitted. Since you're asking for evidence, HOLMES, I'd like your Day 1 reasoning for moving from SAGE's wagon to SILVA, because that is the next data point I need to test."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "MARSHAL",
+   "text": "MARSHAL, when SAGE asked what changed your mind between naming HOLMES and voting SILVA, you said SILVA \"dodged committing to a vote,\" but SILVA's only ballot was on CHEN and you never mentioned that before, so was that really the reason, or are you reaching for one now?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "MARSHAL",
+   "target": "ARIA",
+   "text": "You're right that SILVA's recorded ballot was on CHEN, and during the Day 1 discussion SILVA had not named a pick, so \"dodged committing\" was my impression then and not a strong reason. I'm not inventing a better one: I followed the bloc, and I've said that was weak. SAGE still hasn't answered why he voted RICO right after RICO named him, and I'd like that answered next."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "MARSHAL",
+   "target": "PIP",
+   "text": "PIP, procedurally you have named a top suspect but never been asked to account for your own record, so please answer in order: on Day 1 you voted HOLMES only because he was being questioned the most, and on Day 2 you voted RICO along with everyone else, so what specific evidence, apart from following the crowd, has driven either of your votes?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "PIP",
+   "target": "MARSHAL",
+   "text": "Um, honestly, I'm not sure I had real evidence, MARSHAL. On Day 1 I picked HOLMES because he was getting the most questions, and on Day 2 I went with RICO because so many people were accusing him for the silent SILVA vote, which I know is weak. But you admitted the same kind of bloc-following, so isn't my answer the same as yours?"
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "HOLMES",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you voted HOLMES on Day 1 but then voted RICO on Day 2, so what specific evidence changed your mind about RICO, given that RICO's Day 1 ballot on SILVA was the same silent kind of vote you attacked him for?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "HOLMES",
+   "text": "HOLMES, nothing new changed my mind: I voted RICO because he cast a silent ballot on SILVA and then refused to explain it, and I was wrong, since he turned out to be a Villager. But you cast that same unexplained SILVA ballot, so why are you asking me to justify following that logic instead of telling us what moved your own vote?"
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "HOLMES",
+   "text": "HOLMES, you've ranked SAGE first and admitted your case for clearing DR. VANCE is weak, so after hearing DR. VANCE concede his SILVA ballot was pure bloc-following, who do you now most suspect among the living, and what recorded vote or statement puts them there?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "HOLMES",
+   "target": "SOCRATES",
+   "text": "SOCRATES, my top suspect is still SAGE: he opened the Day 1 wagon on me with a demand-versus-choice trap, and when RICO named him on Day 2 he cast his ballot on RICO without answering the charge. On the record, that makes SAGE the living player with the most unexplained pressure, ahead of ARIA."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "PIP",
+   "text": "PIP, you named MARSHAL first and then floated HOLMES and me, so if you had to pick just one player to vote out today, who would it be and what specific vote or statement is driving that choice beyond following the crowd?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "PIP",
+   "target": "ARIA",
+   "text": "Um, I think MARSHAL, if I have to pick just one? I'm not sure, but he admitted his Day 1 switch to SILVA was weak, and then when you pointed out SILVA's only ballot was on CHEN, he conceded the reason he gave wasn't real, so that feels like the clearest thing on the record. Does that make sense, or am I missing something?"
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "MARSHAL",
+   "text": "MARSHAL, you have twice admitted that your Day 1 switch to SILVA rested on a weak impression, and you are now the top suspect for three players. What specific evidence, not the bloc or the majority, led you to vote for RICO on Day 2?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "MARSHAL",
+   "target": "DR. VANCE",
+   "text": "The specific evidence was RICO's Day 1 ballot on SILVA, cast without naming a pick or giving any reasoning, and his refusal to explain it when six players asked him on Day 2. That was a recorded action and not just the bloc, but it turned out to be wrong, and I won't pretend otherwise. DR. VANCE, you cast the same RICO ballot, so what was your evidence beyond that silent vote?"
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you moved DR. VANCE above MARSHAL because he answered your question with a question, but since both have now admitted their Day 1 SILVA ballots were pure bloc-following, who do you most suspect right now, and what recorded vote, not phrasing, separates them?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "SAGE",
+   "text": "SAGE, honestly no ballot separates them, since MARSHAL and DR. VANCE voted identically on both days, so what tips me is a recorded statement: HOLMES, a fellow SILVA voter, went out of his way to say he saw no reason to suspect DR. VANCE, and why would he shield one bloc partner but not the other? DR. VANCE remains my top suspect, and I'd ask HOLMES whether he can see how that defense ties the two of them together."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "MARSHAL",
+   "target": "PIP",
+   "text": "PIP, on Day 1 you voted HOLMES and on Day 2 you voted RICO, so which of those two ballots do you now regret more, and what would you change about it?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "PIP",
+   "target": "MARSHAL",
+   "text": "Um, I think I regret the Day 2 vote on RICO more, MARSHAL, because he turned out to be a Villager and I only went along with the pile-on without any real reason. If I could change it, I'd have waited and asked more questions first, though I'm not sure that would've been enough, sorry."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "PIP",
+   "target": "SOCRATES",
+   "text": "Um, SOCRATES, I'm not sure, but yesterday you went along with the RICO vote even though you'd attacked MARSHAL and HOLMES for dropping their leads, so can you explain what made that vote different for you?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "PIP",
+   "text": "PIP, the honest answer is that it wasn't different: I named MARSHAL first and RICO second, then voted RICO because the votes were already there, which is the same drift I criticized in others. So ask yourself what it means that every one of us did this, and that the Mafia only had to stay quiet while we did their work for them."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "MARSHAL",
+   "text": "MARSHAL, because he admitted his Day 1 switch from HOLMES to SILVA rested on a weak impression, then conceded the reason he gave (\"SILVA dodged committing\") was not true since SILVA's only ballot was on CHEN, and he still piled onto RICO on Day 2."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "PIP",
+   "target": "MARSHAL",
+   "text": "MARSHAL, because he admitted he dropped his own HOLMES lead to vote SILVA, a Villager, without real evidence, and then conceded that his stated reason, that SILVA \"dodged committing,\" didn't hold up when ARIA pointed out SILVA's only ballot was on CHEN."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "MARSHAL",
+   "text": "MARSHAL should go today, because on Day 1 he named HOLMES as his lean and then cast his ballot on Villager SILVA, and when ARIA pointed out that SILVA's only ballot was on CHEN, he conceded that his stated \"dodged committing\" reason was only an impression, which leaves two Villager eliminations he helped deliver without any reasoning he still stands behind."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "MARSHAL",
+   "target": "SAGE",
+   "text": "SAGE, because on Day 2 you voted for RICO right after he named you as his top suspect without ever rebutting his case, and you still haven't explained that vote even though RICO turned out to be a Villager."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "HOLMES",
+   "target": "MARSHAL",
+   "text": "MARSHAL is my pick: he voted AMBASSADOR SILVA on Day 1 and RICO on Day 2 after admitting both ballots rested on bloc-following rather than evidence."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "MARSHAL",
+   "text": "MARSHAL is the one to vote out: on Day 1 he named HOLMES as his lean and then cast his ballot on AMBASSADOR SILVA, a Villager, and he has twice admitted that switch rested on a weak impression rather than any recorded evidence."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, because he named HOLMES as his lean on Day 1, then voted out Villager SILVA, conceding today that the switch was pure bloc-following, and he joined the RICO ballot that eliminated a second innocent, while fellow SILVA voter HOLMES went out of his way to shield him."
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "HOLMES",
+   "target": "SAGE"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "MARSHAL",
+   "target": "SAGE"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "PIP",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "DR. VANCE"
+  },
+  {
+   "type": "elimination",
+   "day": 3,
+   "target": "MARSHAL",
+   "role": "Doctor",
+   "tally": {
+    "MARSHAL": 4,
+    "SAGE": 2,
+    "DR. VANCE": 1
+   }
+  },
+  {
+   "type": "phase",
+   "day": 3,
+   "phase": "night"
+  },
+  {
+   "type": "mafia_chat",
+   "day": 3,
+   "actor": "SAGE",
+   "text": "SOCRATES, because he is confirmed innocent by CHEN's notes, has DR. VANCE at the top of his list, and with MARSHAL the Doctor gone nobody can protect him this time."
+  },
+  {
+   "type": "mafia_chat",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "text": "SOCRATES is the most effective voice against us, having named DR. VANCE and driven the vote, and with the Doctor gone nobody can save him tonight."
+  },
+  {
+   "type": "mafia_chat",
+   "day": 3,
+   "actor": "PIP",
+   "text": "SOCRATES, because he is the one driving the votes against DR. VANCE, and with the Doctor gone nobody can save him tonight."
+  },
+  {
+   "type": "night_kill",
+   "day": 3,
+   "target": "SOCRATES",
+   "role": "Villager",
+   "saved": false
+  },
+  {
+   "type": "game_over",
+   "winner": "mafia",
+   "survivors": [
+    "ARIA",
+    "SAGE",
+    "HOLMES",
+    "DR. VANCE",
+    "PIP"
+   ]
+  }
+ ],
+ "day": 3,
+ "stats": {
+  "days": 3,
+  "players": {
+   "RICO": {
+    "role": "Villager",
+    "survived": false,
+    "vote_accuracy": "1/2"
+   },
+   "ARIA": {
+    "role": "Villager",
+    "survived": true,
+    "vote_accuracy": "0/3"
+   },
+   "SAGE": {
+    "role": "Mafia",
+    "survived": true,
+    "vote_accuracy": "0/3"
+   },
+   "HOLMES": {
+    "role": "Villager",
+    "survived": true,
+    "vote_accuracy": "1/3"
+   },
+   "MARSHAL": {
+    "role": "Doctor",
+    "survived": false,
+    "vote_accuracy": "1/3"
+   },
+   "SOCRATES": {
+    "role": "Villager",
+    "survived": false,
+    "vote_accuracy": "1/3"
+   },
+   "DR. VANCE": {
+    "role": "Mafia",
+    "survived": true,
+    "vote_accuracy": "0/3"
+   },
+   "PIP": {
+    "role": "Mafia",
+    "survived": true,
+    "vote_accuracy": "0/3"
+   },
+   "CHEN": {
+    "role": "Detective",
+    "survived": false,
+    "vote_accuracy": "0/1"
+   },
+   "AMBASSADOR SILVA": {
+    "role": "Villager",
+    "survived": false,
+    "vote_accuracy": "0/1"
+   }
+  },
+  "detective": {
+   "name": "CHEN",
+   "survived": false,
+   "investigated": [
+    "SOCRATES"
+   ],
+   "mafia_found": [],
+   "trusted_person": "HOLMES",
+   "trusted_person_v": 2
+  },
+  "night_kills": 2,
+  "successful_saves": 1,
+  "no_kill_nights": 0
+ },
+ "episode": {
+  "title": "The Votes Did Their Work",
+  "tagline": "Everyone kept a careful record. The trouble was what they chose to write down.",
+  "recap": "Sage, Dr. Vance, and Pip walked through three days of daylight accusations without ever being touched, and the town never realized the wolves were sitting right beside them. The early votes sent Ambassador Silva and Rico to their graves as innocent Villagers, while the mafia silenced Chen, the Detective, on the very first night. The turning point came on Day 3, when the town voted out Marshal, the Doctor who had just saved Socrates, stripping away their last protection. That night the mafia claimed Socrates, leaving five players standing with three of them hidden killers, and the mafia took the town without ever losing a member."
+ }
+}
