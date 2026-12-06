@@ -1,0 +1,1396 @@
+{
+ "events": [
+  {
+   "type": "game_start",
+   "players": [
+    {
+     "name": "RICO",
+     "seat": 0,
+     "color": "#7cc4ff",
+     "model": "haiku-5.5",
+     "role": "Mafia"
+    },
+    {
+     "name": "ARIA",
+     "seat": 1,
+     "color": "#ff9a9a",
+     "model": "sonnet-5.5",
+     "role": "Mafia"
+    },
+    {
+     "name": "SAGE",
+     "seat": 2,
+     "color": "#b9f6ca",
+     "model": "opus-5.5",
+     "role": "Villager"
+    },
+    {
+     "name": "HOLMES",
+     "seat": 3,
+     "color": "#ffd180",
+     "model": "haiku-5.5",
+     "role": "Doctor"
+    },
+    {
+     "name": "MARSHAL",
+     "seat": 4,
+     "color": "#ce93d8",
+     "model": "sonnet-5.5",
+     "role": "Mafia"
+    },
+    {
+     "name": "SOCRATES",
+     "seat": 5,
+     "color": "#80deea",
+     "model": "opus-5.5",
+     "role": "Villager"
+    },
+    {
+     "name": "DR. VANCE",
+     "seat": 6,
+     "color": "#ffab91",
+     "model": "haiku-5.5",
+     "role": "Detective"
+    },
+    {
+     "name": "PIP",
+     "seat": 7,
+     "color": "#c5e1a5",
+     "model": "sonnet-5.5",
+     "role": "Villager"
+    },
+    {
+     "name": "CHEN",
+     "seat": 8,
+     "color": "#f48fb1",
+     "model": "opus-5.5",
+     "role": "Villager"
+    },
+    {
+     "name": "AMBASSADOR SILVA",
+     "seat": 9,
+     "color": "#9fa8da",
+     "model": "haiku-5.5",
+     "role": "Villager"
+    }
+   ],
+   "player_count": 10,
+   "provider": "claude"
+  },
+  {
+   "type": "phase",
+   "day": 1,
+   "phase": "day"
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "text": "SAGE, I want to hear you explain in your own words why you are choosing to speak up or stay quiet today, and which of the three of us you think should be watched most closely."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "SAGE",
+   "text": "I'd like to hear from PIP first, specifically who they plan to vote for today and the exact reason behind it, so we all have a clear statement to check their later votes against."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "CHEN",
+   "text": "I want to start a file on MARSHAL, so MARSHAL, I'd like to hear who you plan to vote for today and the specific reasoning behind it, so I can check later whether your votes match your words."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "SOCRATES",
+   "text": "CHEN, I would like to hear whom you would vote for today if you had to choose this very moment, and why that reasoning would hold up against your own scrutiny."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "RICO",
+   "text": "CHEN, I want to hear you explain in your own words why you think the first vote should go where it does, because RICO wants to know whether your reasoning holds up or just sounds smart."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "PIP",
+   "text": "Um, I think maybe I'd like to hear from RICO first? I'm not sure, but could you tell us how you want to decide who to vote for today, since nobody has anything to go on yet?"
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "ARIA",
+   "text": "SOCRATES, I'd like to hear you lay out how you plan to decide your vote today and what specific things you'd need to see from someone before you'd put your name on them."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "text": "I want to probe RICO: state the specific, observable behavior behind whichever player you would vote for today, rather than a general impression."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "MARSHAL",
+   "text": "SOCRATES, since you asked CHEN for a hypothetical vote, I'd like you to state, for the record, whom you would vote for today and the specific reason, so the same standard of procedure applies to you as to everyone else."
+  },
+  {
+   "type": "statement",
+   "day": 1,
+   "actor": "HOLMES",
+   "text": "PIP, I'd like you to state which living player you consider most likely Mafia and the specific observation that supports it, so I can test whether your later votes follow from that stated reasoning."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "RICO",
+   "target": "SAGE",
+   "text": "SAGE, you dodged my question earlier when PIP asked you to name a suspect, and you just pushed the spotlight onto someone else. Why did you avoid naming anyone, and who do you actually think is Mafia?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "RICO",
+   "text": "RICO, the record doesn't match what you said: your only earlier question went to CHEN, and PIP's question went to you, not me, so I couldn't have dodged a question that was never asked. Since you want a name, my early suspicion is on you, because inventing a dodge to put me on the spot is the first false claim anyone has made today."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "CHEN",
+   "text": "CHEN, when SOCRATES asked whom you would vote for if you had to choose right now, you answered by opening a file on MARSHAL instead of giving a name for today, so who is your actual vote and why are you avoiding saying it?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "ARIA",
+   "text": "ARIA, check the order: my question to MARSHAL came before SOCRATES ever asked me anything, so I couldn't have been dodging it. But here's my answer now: my vote today is RICO, because SAGE is right that RICO invented a dodge that never happened, and a false claim on the record is the only hard data point we have."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, your very first words asked SAGE which of \"the three of us\" should be watched most closely, yet there are ten of us alive, so which three did you mean, and why had you already drawn a smaller circle before anyone had spoken?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SOCRATES",
+   "text": "My wording was careless: I meant to ask SAGE to look at the players who had spoken most, not to name a secret short list, and I should have said so. Mes amis, \u00e9coutez, I'd rather we all keep our attention on what each player has actually said and voted for."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "PIP",
+   "target": "DR. VANCE",
+   "text": "Um, DR. VANCE, I'm not sure, but there's some suspicion floating around, so could you maybe explain why you asked RICO for specific observable behavior when nobody had really said anything yet? I just want to understand your reasoning, I think?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "PIP",
+   "text": "PIP, fair question. I asked RICO for a concrete example because a claim with no observable behavior behind it can't be tested, and I'd ask the same of anyone."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "RICO",
+   "text": "RICO, you accused SAGE of dodging a question that, as SAGE and CHEN both pointed out, was never asked of them, and you have not answered that correction. If the record shows no such question, why did you put it forward as fact, and what did you hope to gain from it?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "RICO",
+   "target": "HOLMES",
+   "text": "HOLMES, fair point, and I'll own it: I said SAGE dodged a question, and the record shows nobody asked SAGE that, so I got it wrong. I was pushing for pressure on SAGE, which was careless, and I'd rather be corrected than keep a false claim standing."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "PIP",
+   "text": "PIP, you said you wanted to hear from RICO first and then, when asked to name a suspect, you said you weren't sure and asked RICO how they wanted to decide the vote. Why did you turn the spotlight back on RICO instead of naming anyone yourself?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "PIP",
+   "target": "AMBASSADOR SILVA",
+   "text": "Um, I think I just didn't have anyone to point at yet, so I asked RICO because I honestly wasn't sure what to go on? But since you're asking, maybe RICO's false claim about SAGE is the only real thing I've seen so far, so I'd lean toward RICO, I think?"
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "CHEN",
+   "text": "CHEN, you named RICO as your vote today, but beyond SAGE's correction, which player do you most suspect of being Mafia and what specific observation from the record supports it?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "MARSHAL",
+   "text": "MARSHAL, RICO is still my top suspect, because RICO only admitted the invented dodge after HOLMES cornered him on it, never when SAGE first corrected it. My second entry is ARIA, who misread the record the same way by accusing me of dodging SOCRATES when my question came first, and two false framings in one day is a pattern I'm watching."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "PIP",
+   "text": "PIP, you only leaned toward RICO after AMBASSADOR SILVA pressed you, so set aside what SAGE and I already pointed out and tell me which living player you most suspect based on something you noticed yourself, and what exactly it was."
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "PIP",
+   "target": "CHEN",
+   "text": "Um, I'm not sure, but the thing that stuck with me was AMBASSADOR SILVA's \"the three of us\" wording, because it seemed like an odd thing to say with ten players, and the explanation afterward felt kind of vague to me? So maybe SILVA is who I'd watch most, though I could be wrong, I think?"
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, you opened today by asking me to name a suspect, yet you've put a question to PIP and explained your \"three of us\" wording without naming anyone yourself, so which living player do you most suspect and what specific moment in today's record puts them there?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SAGE",
+   "text": "SAGE, I'd put my suspicion on RICO, because RICO opened the day by accusing SAGE of a dodge that the record shows was never asked, and only retracted it after HOLMES pressed. Mes amis, \u00e9coutez, I'm not claiming certainty, just pointing to the clearest false claim so far."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "CHEN",
+   "text": "CHEN, you've put RICO forward as your vote and named ARIA as your second suspect, but ARIA's accusation was about the dodge claim, not a random pick. Before this day ends, what specific observable behavior from your own record shows you're reasoning from evidence rather than just matching SAGE's correction?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, SAGE never pointed out that RICO stayed silent through SAGE's correction and only conceded once HOLMES pressed him; that timing is my own observation, and SILVA has since repeated it. And for the file, ARIA's accusation wasn't about RICO's dodge claim at all, it was ARIA claiming I dodged SOCRATES, so why are you recasting it as something more reasonable than what the record shows?"
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "ARIA",
+   "text": "ARIA, you claimed I dodged SOCRATES when my question to MARSHAL was already on the record before SOCRATES ever spoke to me, and you haven't said a word since that was corrected. Did you misread the order, or were you trying to put pressure on me the same way RICO tried it on SAGE?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "CHEN",
+   "text": "CHEN, I misread the order. I saw your answer come after SOCRATES's question and didn't check that your MARSHAL question came first, so that's on me and I should have said so sooner. It was a sloppy read, not an attempt to pressure you, and I'd rather you judge me on how I vote from here."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "RICO",
+   "text": "RICO, you have not yet stated which player you would vote for today, so what specific observable behavior from the record is behind that choice?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "RICO",
+   "target": "DR. VANCE",
+   "text": "CHEN's Day 1 file on MARSHAL and the way CHEN pressed SAGE and PIP look like a coordinated push to steer the vote, and CHEN keeps dodging the question about why they're avoiding a name. My vote is CHEN, because the record shows CHEN opened a file on MARSHAL instead of answering SOCRATES, then pushed everyone else for specifics while skipping their own."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "PIP",
+   "target": "HOLMES",
+   "text": "HOLMES \u2192 HOLMES: Um, HOLMES, I'm not sure, but you asked me who I thought was Mafia and why, so who are you planning to vote for today, and what exactly made you pick them?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "PIP",
+   "text": "PIP, I'm voting RICO. RICO falsely said SAGE dodged a question that was never asked, and conceded only after I pressed, which makes that the clearest impossibility in the record so far."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "CHEN",
+   "text": "CHEN, you've named RICO as your vote, but which living player do you most suspect of being Mafia, and what specific moment in the record makes you think so?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "HOLMES",
+   "text": "RICO is still my top suspect. After admitting the false dodge claim about SAGE, he turned around and voted me for \"dodging\" SOCRATES, the very misreading ARIA had already conceded was wrong, so that's two false framings from RICO in one day."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "PIP",
+   "text": "PIP, within a few exchanges you told AMBASSADOR SILVA you'd lean toward RICO, then told CHEN that SILVA is who you'd watch most, so which of those two is your actual vote today, and why did your answer change depending on who was asking?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "PIP",
+   "target": "SAGE",
+   "text": "Um, SAGE, I'm sorry, I think the answer changed because I was honestly unsure and kept grabbing onto whatever stood out most at that moment? If I have to pick one right now, I think my actual vote is RICO, since the false claim about you is the clearest thing on the record, though I could be wrong."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "HOLMES",
+   "text": "HOLMES, you voted RICO after pressing him on the false dodge claim, but you never explained why you thought that claim was the clearest impossibility rather than checking the record on the other players' exchanges, so what made you settle on RICO so quickly?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, I settled on RICO because the false dodge claim was a checkable contradiction: the record shows no question was put to SAGE, so RICO's claim cannot be true under any reading. I have since checked the other exchanges too, and RICO's invented claim is still the only flat impossibility on record so far."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "SAGE",
+   "text": "SAGE, you've pushed hard on RICO's false claim and on PIP's shifting answers, so which living player do you most suspect of being Mafia, and what specific moment in today's record puts them there?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "ARIA",
+   "text": "RICO, ARIA, because after conceding to HOLMES that his dodge claim about me was false, he voted CHEN for \"skipping SOCRATES,\" the same misreading you had already admitted was wrong. He also said CHEN \"pressed SAGE,\" and nowhere in today's record did CHEN ever put a question to me."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "RICO",
+   "target": "CHEN",
+   "text": "CHEN, who do you most suspect of being Mafia, and what specific moment in today's record makes you think so?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "RICO",
+   "text": "You, RICO, and you're the third person to ask me that today, after MARSHAL and HOLMES, so you're the one now asking a question I've already answered twice. The moment is your vote on me: you said I \"pressed SAGE\" when I never put a single question to SAGE, which makes it your second invented claim after the fake dodge."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "SAGE",
+   "text": "SAGE, if RICO flips Innocent tomorrow, which of the players now piling onto him, CHEN, HOLMES, SILVA or PIP, would you examine first, and why would a Mafia member choose to make such an easily checked false claim on Day 1 instead of staying quiet?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "SOCRATES",
+   "text": "SOCRATES, I'd examine PIP first, who leaned RICO when SILVA asked, named SILVA when CHEN asked, then settled back on RICO once the pile was safe, while SILVA would come second for borrowing CHEN's \"only conceded after HOLMES pressed\" point as his own reasoning. As for why Mafia would make a checkable claim, I can't say it was calculated, but one slip I could forgive; it's RICO's second invention, saying CHEN \"pressed SAGE\" right after conceding the first, that I can't explain as innocent carelessness."
+  },
+  {
+   "type": "question",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, PIP named you as the player to watch most because of your \"the three of us\" wording, and SAGE has placed you second for borrowing CHEN's point about RICO conceding only after HOLMES pressed, so what specific observation of your own, not one repeated from CHEN, led you to name RICO?"
+  },
+  {
+   "type": "answer",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "MARSHAL",
+   "text": "MARSHAL, my own observation is that RICO opened the day by stating as fact that SAGE dodged a question, and the record shows no one ever asked SAGE that. Nobody had yet pointed out the error when I first flagged his claim, so the falsehood was clear to me from the transcript itself. \u00a1Qu\u00e9 l\u00e1stima! I'd rather judge players on claims we can check than on who is pushing hardest."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "RICO",
+   "text": "RICO should be eliminated today because RICO opened the day by falsely claiming SAGE dodged a question that the record shows was never asked, and then voted CHEN for \"skipping SOCRATES\" after conceding that same misreading."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "RICO",
+   "text": "RICO, because after conceding to HOLMES that his claim that I dodged a question was false, he immediately voted CHEN for \"dodging SOCRATES\" and \"pressing SAGE,\" two more claims the record contradicts, which makes three false framings from one player in a single day."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "RICO",
+   "text": "RICO should be eliminated because RICO falsely claimed SAGE dodged a question that was never asked, conceded only after I pressed, and then voted CHEN while repeating a second false claim that CHEN pressed SAGE."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "PIP",
+   "target": "RICO",
+   "text": "RICO, because he stated as fact that SAGE dodged a question that was never asked, and then said CHEN \"pressed SAGE\" when the record shows CHEN never put a question to SAGE."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "RICO",
+   "target": "CHEN",
+   "text": "CHEN should be eliminated today because CHEN's vote on RICO and accusations against ARIA and SAGE were built on repeated claims that the record contradicts, such as the false \"dodge\" framing and the claim that CHEN \"pressed SAGE\" when CHEN never questioned SAGE."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "RICO",
+   "text": "RICO, because after conceding to HOLMES that his claim about SAGE dodging was false, he voted CHEN while claiming CHEN \"pressed SAGE,\" and the record shows CHEN never put a single question to SAGE, which makes two invented claims in one day."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "CHEN",
+   "text": "CHEN, because you led the pile onto RICO and then listed ARIA as your second suspect over a misreading ARIA openly conceded, which looks like steering the vote rather than weighing the record."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "RICO",
+   "text": "RICO, because he falsely claimed SAGE dodged a question nobody asked, then voted me for \"pressing SAGE\" when I never put a single question to SAGE, which makes two invented claims on the record in one day."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "PIP",
+   "text": "PIP, you told SILVA you leaned RICO, told CHEN that SILVA was who you'd watch most, then went back to RICO when SAGE pressed, and three different answers in one day is a recorded contradiction."
+  },
+  {
+   "type": "accusation",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "RICO",
+   "text": "RICO, you opened the day by falsely claiming SAGE dodged a question the record shows was never asked, conceded only after HOLMES pressed, and then voted CHEN for a misreading of the order that you never corrected."
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "SAGE",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "ARIA",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "RICO",
+   "target": "CHEN"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "SOCRATES",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "PIP",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "MARSHAL",
+   "target": "CHEN"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "CHEN",
+   "target": "RICO"
+  },
+  {
+   "type": "vote",
+   "day": 1,
+   "actor": "AMBASSADOR SILVA",
+   "target": "RICO"
+  },
+  {
+   "type": "elimination",
+   "day": 1,
+   "target": "RICO",
+   "role": "Mafia",
+   "tally": {
+    "RICO": 8,
+    "CHEN": 2
+   }
+  },
+  {
+   "type": "phase",
+   "day": 1,
+   "phase": "night"
+  },
+  {
+   "type": "mafia_chat",
+   "day": 1,
+   "actor": "ARIA",
+   "text": "HOLMES, because they are the sharpest at checking the record against what people claim, and they would be the most dangerous to us if they keep scrutinizing the remaining players."
+  },
+  {
+   "type": "mafia_chat",
+   "day": 1,
+   "actor": "MARSHAL",
+   "text": "HOLMES, because they are the sharpest at cross-checking the record and drove the RICO vote, so removing them protects us from the most dangerous scrutiny and keeps suspicion off ARIA and me."
+  },
+  {
+   "type": "investigation",
+   "day": 1,
+   "actor": "DR. VANCE",
+   "target": "CHEN",
+   "result": "INNOCENT"
+  },
+  {
+   "type": "protection",
+   "day": 1,
+   "actor": "HOLMES",
+   "target": "SAGE"
+  },
+  {
+   "type": "night_kill",
+   "day": 1,
+   "target": "HOLMES",
+   "role": "Doctor",
+   "saved": false
+  },
+  {
+   "type": "phase",
+   "day": 2,
+   "phase": "day"
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "SAGE",
+   "text": "The ballots from Day 1 stand out: only two votes went to CHEN, one from RICO, who turned out to be Mafia, and the other from MARSHAL, who was otherwise silent in the recorded discussion. MARSHAL, what did you see in CHEN that nobody else did, given that CHEN was the one correcting RICO's false claim about me? ARIA's misreading of the question order is worth a second look, but my strongest suspicion right now is MARSHAL."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "PIP",
+   "text": "Um, I'm not sure, but MARSHAL's vote bothers me? RICO voted CHEN and MARSHAL was the only other one who voted CHEN, while everyone else voted RICO, and that seems like a weird thing to match. ARIA is maybe second, since CHEN said she misread the order of questions, but I could be wrong. MARSHAL, can you explain why you voted CHEN?"
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "ARIA",
+   "text": "RICO was Mafia, so I'm looking at who stayed vague while he got cornered, and PIP is the one for me. PIP's answers on Day 1 were so fuzzy that SILVA called them out, and then PIP leaned on the RICO vote only after CHEN and SAGE had already led the way. CHEN, I'd like to hear why you tagged me as a second suspect over a question-order slip, but PIP, I want a straight answer from you first: who did you suspect before the crowd settled on RICO?"
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "MARSHAL",
+   "text": "Procedure first: each of us gives one suspect with one reason, then we vote, with no switching at the last moment. My top suspect is PIP, whose vague answers on Day 1 drew SILVA's scrutiny, and PIP jumped onto the RICO vote without ever explaining their own reasoning. CHEN, I also want a clear answer on why you singled out ARIA over a question-order slip, since that was thin evidence compared to what we later learned about RICO."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "text": "Mes amis, \u00e9coutez: the clearest recorded pattern belongs to MARSHAL, who was the only other voter for CHEN on Day 1 and then stayed silent, even though CHEN was the one who exposed RICO's false claim about SAGE. ARIA's misreading of the question order is a weaker signal, and DR. VANCE's request to RICO was explained as a way to keep claims testable. MARSHAL, why did CHEN draw your only vote?"
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "CHEN",
+   "text": "MARSHAL is my top suspect: he was silent all of Day 1, then his only recorded action was matching RICO's vote on me, the one player correcting RICO's lie about SAGE. ARIA, I flagged you because misreading the question order mirrored RICO's own distortion, but today you skipped the obvious MARSHAL-RICO link and went after PIP instead, which goes in my file. MARSHAL, give us your reasoning for that CHEN vote before we decide anything."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "SOCRATES",
+   "text": "Why would a Mafia partner tie himself to RICO's doomed vote, unless he feared RICO's fall would expose him anyway, or simply misjudged where the town was heading? MARSHAL, you said nothing on Day 1 yet cast the only vote matching RICO's, so tell us what reasoning about CHEN you held that you never spoke aloud. And notice that the Mafia killed HOLMES, the man who cornered RICO; I ask everyone, ARIA and DR. VANCE included, whose quiet benefits most from that silence, though for now my suspicion rests firmly on MARSHAL."
+  },
+  {
+   "type": "statement",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "text": "Looking at the Day 1 ballots, eight of ten votes went to RICO, and the only other vote against CHEN came from MARSHAL, which makes that choice my strongest data point. I have seen no explanation from MARSHAL for it in the record. PIP's vague answers, which SILVA already questioned, and ARIA's misreading of question order are weaker signals with fewer data points. MARSHAL first, then PIP, and I want MARSHAL to explain that vote before we move on."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "SAGE",
+   "text": "SAGE, since you've named me as your top suspect, procedure says we hear your full ranking, so who do you most suspect after me, and what specific recorded action is your reason?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "MARSHAL",
+   "text": "After you, MARSHAL, it's ARIA: she misread the question order on Day 1, and today she skipped the MARSHAL-RICO ballot match entirely to go after PIP. I've answered your question, and you've now been asked by six of us why you voted CHEN, so give that answer instead of another procedural question."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, on Day 1 you made a request of RICO and later had to defend it as merely keeping claims testable, so I ask you plainly: if RICO was Mafia all along, did your request make him easier or harder for the town to catch, and why should we believe it was the former?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "SOCRATES",
+   "text": "SOCRATES, the request forced RICO to commit to a specific, checkable claim, and when that claim about SAGE proved false, it exposed his lie, so the data favors \"easier.\" I'd rather judge that by the outcome than by my intent, and the outcome is that RICO was caught on his own words."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "PIP",
+   "target": "AMBASSADOR SILVA",
+   "text": "Um, SILVA, I'm not sure, but you said \"three of us\" on Day 1 and called it careless, and today you pushed hard on MARSHAL right after others did. Can you explain what you meant by \"three of us,\" and why you're so sure about MARSHAL?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "target": "PIP",
+   "text": "PIP, \"three of us\" was a careless way of grouping the players who had questioned RICO's early claims, and I should have said so plainly. MARSHAL remains my suspicion because his only recorded action was the lone CHEN vote that matched RICO's, and he has not explained it."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, when SOCRATES asked whether your Day 1 request made RICO easier or harder to catch, you answered about the outcome and never about why you made that request before anyone knew RICO was Mafia, so what did you expect it to accomplish at the moment you made it?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "ARIA",
+   "text": "ARIA, I asked RICO for a specific, checkable claim because vague accusations can't be tested, and a testable claim gives the town a way to check it against the record. I had no idea RICO was Mafia at that point, so the aim was simply to get evidence we could verify instead of impressions."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, you've named MARSHAL for the CHEN vote, but PIP just questioned your \"three of us\" wording, so who is your second suspect, and which recorded vote or statement puts them there?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SAGE",
+   "text": "My second suspect is PIP, because I flagged PIP's vague Day 1 answers and PIP has since pressed me on the \"three of us\" wording without offering a clear reason of their own. I still think MARSHAL's lone CHEN vote is the sharper signal, so I'll keep that as my main concern."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "target": "MARSHAL",
+   "text": "MARSHAL, you cast the only vote against CHEN on Day 1, and since then you've pressed six people for explanations while never giving your own reasoning. Why did you vote CHEN when everyone else was moving toward RICO?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "AMBASSADOR SILVA",
+   "text": "I voted CHEN on Day 1 because CHEN was steering the vote so early, and I wanted a reason before the crowd followed. That read was weak, and the RICO result shows it was wrong. But matching a doomed player's ballot isn't coordination, and I held back from changing my vote after the pile-on because I don't switch at the last moment."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "CHEN",
+   "target": "SOCRATES",
+   "text": "SOCRATES, now that MARSHAL has finally explained his CHEN vote, does he stay your top suspect, or has your questioning of DR. VANCE and your hint about ARIA shifted your file to someone else, and which recorded vote or statement puts them there?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "CHEN",
+   "text": "MARSHAL stays at the top of my file, CHEN, because his late explanation that you were \"steering too early\" was never spoken on Day 1, and his excuse that he doesn't switch at the last moment explains nothing about why he chose you in the first place. DR. VANCE answered my question with a coherent account, and ARIA's choice to skip the MARSHAL-RICO ballot match and go after PIP keeps her second, so ask yourselves why anyone would look away from the one ballot that matched a proven Mafia's."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "MARSHAL",
+   "text": "MARSHAL, you cast the only vote against CHEN on Day 1, and you have not yet given a data-backed reason for it; what specific observation about CHEN's Day 1 behavior led you to that vote, and can you cite it?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "DR. VANCE",
+   "text": "My observation was that CHEN committed early to a lean on RICO and flagged ARIA over a question-order slip, which I read as steering on thin evidence, and that is all I can cite. It was a weak read and the RICO result shows it, but a wrong vote is not a Mafia signal, so I'd ask the table to compare it with the vague answers PIP has given since Day 1."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, you've spent the whole day on MARSHAL and only briefly named PIP, so if the table swung away from MARSHAL, who would be your next suspect after PIP, and which exact vote or statement of theirs puts them there?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "target": "ARIA",
+   "text": "ARIA, my next suspect would be ARIA, since she skipped the MARSHAL-RICO ballot match to go after PIP instead, and her Day 1 misreading of question order is still on the record."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "SOCRATES",
+   "text": "SOCRATES, your Day 1 ballot went to RICO before he admitted his claim was false, so which specific statement of his did you rely on when you cast that vote?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, the statement I relied on was RICO's claim that SAGE dodged a question nobody had asked, which SAGE and CHEN corrected on the record, and I see nothing in the record showing my ballot came before his admission. But you voted RICO too, so I'll ask why you're questioning the timing of my vote rather than MARSHAL's unexplained one."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you pressed DR. VANCE hard on his Day 1 request and then pinned your RICO ballot on a timing question nobody raised, so could you explain why you chose that line of attack instead of answering MARSHAL's question directly?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, the timing question came from DR. VANCE, not me, and MARSHAL never asked me anything, so which question do you believe I dodged? I'd also ask why you're recasting my answer as an attack when the only unexplained ballot that matched a proven Mafia's still belongs to MARSHAL."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, you've pushed hard on me and SOCRATES while staying out of the line of fire yourself, so by the same standard of a cited record: which player besides me do you suspect, and what specific vote or statement of theirs is your reason?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "MARSHAL",
+   "text": "My second suspect is PIP. PIP's Day 1 answers drew SILVA's scrutiny, and PIP's RICO vote came only after CHEN and SAGE had already set the lean, so PIP has offered no independent reasoning on the record."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, you accused SOCRATES of choosing a timing attack instead of answering MARSHAL's question, but the record shows DR. VANCE raised the timing and MARSHAL never asked SOCRATES anything, so why did you misstate the record in a way that cast suspicion on SOCRATES?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SAGE",
+   "text": "SAGE is right, and I misstated the record: DR. VANCE raised the timing question, and MARSHAL never asked SOCRATES anything, so I was wrong to pin that on SOCRATES. I'll withdraw that accusation and keep my focus on MARSHAL's unexplained CHEN vote."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "ARIA",
+   "text": "ARIA, you voted RICO on Day 1 alongside eight others, yet today you passed over the only ballot that matched his and aimed at PIP instead, so tell me: if you vote today, will it fall on MARSHAL or PIP, and what recorded fact makes PIP's vague words weigh more than MARSHAL's matched vote?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "SOCRATES",
+   "text": "My vote falls on PIP today. MARSHAL has at least given his reasoning for the CHEN vote, even if it was a weak read, while PIP still hasn't answered my question about who they suspected before the crowd settled on RICO. PIP's RICO vote came after the lean was set, and both SILVA and DR. VANCE have flagged those same vague answers. A wrong vote on Day 1 tells me less than a refusal to give any reasoning."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "CHEN",
+   "target": "MARSHAL",
+   "text": "MARSHAL, you say you voted for me on Day 1 because I leaned toward RICO early, but the record shows PIP declared that same lean right alongside me, so why did your only ballot land on me rather than PIP, and why do you now call PIP's vagueness the bigger problem when you didn't act on it then?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "CHEN",
+   "text": "I picked you because you were the one who went further and named a second suspect, ARIA, on a thin question-order slip, while PIP only stated a lean; that was a weak read and I've admitted it. I'm raising PIP now because the vagueness has persisted through today, and new behavior is a fair reason to update, so let's vote on the record as it stands."
+  },
+  {
+   "type": "question",
+   "day": 2,
+   "actor": "PIP",
+   "target": "CHEN",
+   "text": "Um, CHEN, I'm not sure, but when you voted RICO on Day 1, was it because of his false claim about SAGE or because you'd already decided earlier, and why did you flag ARIA as a second suspect instead of someone else?"
+  },
+  {
+   "type": "answer",
+   "day": 2,
+   "actor": "CHEN",
+   "target": "PIP",
+   "text": "PIP, my RICO vote came from his false claim that SAGE dodged a question nobody asked, plus the fact that he only admitted it was careless after HOLMES cornered him. I flagged ARIA second because her slip on the question order was the only other distortion of the record I saw that day, and today she has looked past the one ballot that matched RICO's, which is MARSHAL's, so she stays in my file."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "PIP",
+   "text": "PIP, because their Day 1 answers were vague enough that SILVA called them out, their RICO vote came only after CHEN and SAGE had set the lean, and they still haven't answered who they suspected before the crowd settled."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "CHEN",
+   "target": "MARSHAL",
+   "text": "MARSHAL should go today, because his Day 1 ballot was the only one that matched RICO's vote on me. He only explained it after six of us pressed him, and since then he has kept pushing suspicion onto PIP."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "MARSHAL",
+   "text": "MARSHAL, because his only recorded action on Day 1 was the lone ballot matching RICO's vote on CHEN, the player who exposed RICO's lie, and his explanation came only today after six of us asked, so why should we accept a reason he never thought worth saying aloud when it mattered?"
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "PIP",
+   "text": "PIP, because your Day 1 answers were vague enough that SILVA called them out, and your RICO vote came only after CHEN and SAGE had already set the lean, with no independent reasoning on the record."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "PIP",
+   "target": "MARSHAL",
+   "text": "MARSHAL, because his lone Day 1 ballot for CHEN matched RICO's vote, and his explanation only came after six players asked for it."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "target": "MARSHAL",
+   "text": "MARSHAL is my pick for elimination today: MARSHAL cast the only ballot against CHEN on Day 1, a vote that matched RICO's, and his explanation was a weak read that he admitted was wrong."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "MARSHAL",
+   "text": "MARSHAL should go: his only recorded action on Day 1 was the lone ballot matching RICO's vote on CHEN, and the reason he gave today, that CHEN was \"steering too early,\" was never spoken on Day 1, while PIP stated the same RICO lean and drew no vote from him."
+  },
+  {
+   "type": "accusation",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "MARSHAL",
+   "text": "MARSHAL should be eliminated today, because his only Day 1 ballot went to CHEN, the one player who exposed RICO's false claim, and his stated reason was a weak read he never raised during the discussion."
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "SOCRATES",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "SAGE",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "MARSHAL",
+   "target": "PIP"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "PIP",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "ARIA",
+   "target": "PIP"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "CHEN",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "vote",
+   "day": 2,
+   "actor": "AMBASSADOR SILVA",
+   "target": "MARSHAL"
+  },
+  {
+   "type": "elimination",
+   "day": 2,
+   "target": "MARSHAL",
+   "role": "Mafia",
+   "tally": {
+    "MARSHAL": 6,
+    "PIP": 2
+   }
+  },
+  {
+   "type": "phase",
+   "day": 2,
+   "phase": "night"
+  },
+  {
+   "type": "investigation",
+   "day": 2,
+   "actor": "DR. VANCE",
+   "target": "PIP",
+   "result": "INNOCENT"
+  },
+  {
+   "type": "night_kill",
+   "day": 2,
+   "target": "CHEN",
+   "role": "Villager",
+   "saved": false
+  },
+  {
+   "type": "phase",
+   "day": 3,
+   "phase": "day"
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "PIP",
+   "text": "Um, maybe I'm wrong? But ARIA is the one I keep coming back to. She voted for me on Day 2 right alongside MARSHAL, who was Mafia, and she was also the one who misread the question order on Day 1. AMBASSADOR SILVA's \"three of us\" wording still bugs me a little, but I'm not sure, so can someone tell me why ARIA went after me instead of MARSHAL?"
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "SOCRATES",
+   "text": "Consider who benefits from CHEN's death. CHEN was the first to flag ARIA's misreading on Day 1, and now that voice is silenced. ARIA is also the only living player who stood beside the now-confirmed Mafia MARSHAL, both pushing PIP and voting PIP while everyone else voted MARSHAL. ARIA, I ask you plainly: when MARSHAL was sinking and the whole town could see why, what in PIP's play convinced you to cast the one ballot that would have saved him? Until I hear a reason that holds up, my suspicion rests on ARIA."
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "text": "My tally for Day 3 is ARIA first, SAGE second, and SOCRATES third. On Day 2 the only two ballots for PIP came from MARSHAL, who was Mafia, and ARIA, who had also misread question order on Day 1. SAGE and SOCRATES each voted for RICO and then MARSHAL, which matches the confirmed Mafia pair, so they carry less risk. ARIA, your vote aligned with the Mafia alternative, so I'd like your reasoning for that vote before we decide anything today."
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "AMBASSADOR SILVA",
+   "text": "I would look hardest at ARIA. On Day 2, ARIA's ballot went to PIP at the same moment MARSHAL was pushing PIP as an alternative target, and ARIA had earlier misread the order of questions on Day 1. PIP's vague answers deserve follow-up, but PIP voted RICO and then MARSHAL, both of whom turned out to be Mafia, so ARIA's alignment with the deflection is the stronger concern. ARIA, why did you back PIP so quickly on Day 2?"
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "SAGE",
+   "text": "ARIA is my top suspect: on Day 2 she was the only player besides MARSHAL to vote PIP, even though six of us had already laid out the case against him, and she spent the day pushing PIP right alongside him. It also stands out that CHEN, who flagged ARIA on Day 1 over the question-order misreading, was killed last night. ARIA, why did you stay on PIP when the evidence against MARSHAL was so clear?"
+  },
+  {
+   "type": "statement",
+   "day": 3,
+   "actor": "ARIA",
+   "text": "PIP, fair question. I went after you because your Day 1 answers stayed vague, and I'll admit that MARSHAL landing on the same name makes it look worse in hindsight. But I voted RICO on Day 1 when the evidence was clear, and I'm not going to be bullied into defending a read just because a Mafia member happened to share it. The thing I can't shake is AMBASSADOR SILVA's \"three of us\" wording, which you also flagged, and \"careless grouping\" feels like a convenient explanation. SILVA, who exactly did you mean by \"three of us\"?"
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "DR. VANCE",
+   "text": "DR. VANCE, you ranked me second right after admitting that SOCRATES and I voted with the town on both RICO and MARSHAL, so who do you most suspect now after hearing ARIA's answer, and what evidence actually puts anyone besides ARIA on your list?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "SAGE",
+   "text": "My only evidence-based suspect is still ARIA, since her Day 2 ballot went to PIP alongside MARSHAL and her answer doesn't explain that choice. Beyond her, I have no recorded action that justifies a second suspect, so I'd rather not spread suspicion without data."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "SAGE",
+   "text": "SAGE, you've argued ARIA is the top suspect, yet your Day 2 vote went to MARSHAL and your Day 1 vote went to RICO, both confirmed Mafia-or-tied to the town's picks. What evidence, specifically, do you have against ARIA beyond her Day 2 ballot, and how do you explain your own ballots being so closely aligned with the eventual outcomes?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "DR. VANCE",
+   "text": "Beyond the Day 2 ballot, ARIA misread the question order on Day 1, CHEN flagged it and was killed last night, and today she answered PIP's question by turning to SILVA's \"three of us\" remark from Day 1 instead of explaining her vote. As for my ballots, they landed on RICO and MARSHAL because I followed the evidence, and DR. VANCE, it was you who said earlier that voting with the confirmed Mafia pair made SOCRATES and me lower risk, so why is that now a mark against me?"
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "PIP",
+   "target": "ARIA",
+   "text": "Um, ARIA, I'm sorry, I'm not sure how to say this nicely, but everyone is pointing at you now, and your answer to me kind of skipped the part about your vote? Can you tell us, in plain words, why you picked me on Day 2 when the case against MARSHAL was so clear to everyone else?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "PIP",
+   "text": "PIP, plain words: I voted you because your Day 1 answers stayed vague and I never got a clear follow-up, and I stuck with that read without weighing how much the MARSHAL case had grown by Day 2. That was a misjudgment, not a signal, and I'd rather you judge me on my Day 1 vote for RICO than on one ballot that happened to match his."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, when I asked you to clarify \"three of us\" a moment ago, you opened your turn by naming me and never touched the question, so I'll ask it once more: which three people did you mean, and were you one of them?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "AMBASSADOR SILVA",
+   "target": "ARIA",
+   "text": "ARIA, that was careless wording on my part, not a hidden reference. I meant the players who had been pressing RICO on Day 1, and yes, I was one of them."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SOCRATES",
+   "text": "SOCRATES, you said CHEN's death benefits ARIA, yet you also pushed ARIA hardest while CHEN's murder was still unexplained. Why did you tie CHEN's death to ARIA so quickly instead of asking who else gains from his silence?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "AMBASSADOR SILVA",
+   "text": "A fair question, SILVA, so tell me which other living player CHEN had named or threatened, because I tied his death to ARIA only since his one recorded suspicion besides RICO was her. And if you see another beneficiary, why ask me rather than name them yourself?"
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "AMBASSADOR SILVA",
+   "text": "SILVA, the record shows HOLMES, SAGE and CHEN doing the pressing on RICO while you spent Day 1 questioning PIP's vagueness, so if \"three of us\" meant RICO's accusers, tell me which recorded moment of yours placed you in that group rather than among some other three you had in mind?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "AMBASSADOR SILVA",
+   "target": "SOCRATES",
+   "text": "My recorded placement is my Day 1 ballot for RICO, which I cast alongside the players pressing him, and that is why I counted myself in the group. Questioning PIP's vagueness was a separate concern, not a reason I was excluded from the RICO pressure."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "AMBASSADOR SILVA",
+   "text": "AMBASSADOR SILVA, setting aside me for a moment, which single living player do you most suspect right now, and what specific recorded action of theirs makes you say so?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "AMBASSADOR SILVA",
+   "target": "ARIA",
+   "text": "SOCRATES is my top suspect right now. He tied CHEN's death to ARIA within minutes of the kill, and he then answered my question about it by demanding I name someone else, which avoided explaining his own reasoning."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "SAGE",
+   "text": "SAGE, you voted RICO on Day 1 and MARSHAL on Day 2, so what specific data point convinced you that MARSHAL was a stronger target than PIP, given that PIP was the only other player with a documented vague answer on Day 1?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "DR. VANCE",
+   "text": "The data point was MARSHAL's Day 1 ballot: he and the now-confirmed Mafia RICO cast the only two votes for CHEN. That is a recorded action matching a known Mafia member, while PIP's vague answers were only a style issue, and PIP voted RICO like the rest of us. DR. VANCE, you told me a moment ago you have no recorded action justifying a second suspect beyond ARIA, so why is this your third question aimed at me?"
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "ARIA",
+   "text": "ARIA, you told PIP you stuck with your Day 1 read on him \"without weighing how much the MARSHAL case had grown,\" yet six players had laid out that case publicly before the Day 2 vote, so what exactly were you weighing during that discussion that let you ignore all of it and land on the same name as MARSHAL?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "SAGE",
+   "text": "I was weighing PIP's vagueness and nothing else, and I stayed anchored to that read instead of updating, which was a real mistake, but a stubborn read is not the same as protecting MARSHAL. If I were protecting him, I'd have had no reason to vote RICO on Day 1 when it counted, and I'd rather you look at who has been pushing hardest to close the book on me without offering another suspect, which is SAGE's pattern today."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "PIP",
+   "target": "SOCRATES",
+   "text": "Um, SOCRATES, I'm not sure, but you voted RICO on Day 1 and MARSHAL on Day 2 like most of us, so what made you decide MARSHAL was the right Day 2 vote, and did anyone's argument change your mind or was it already your plan?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "PIP",
+   "text": "PIP, it was MARSHAL's own record: his Day 1 ballot for CHEN was the only one besides RICO's, and when pressed he called it a weak read rather than giving a real reason. I reached that conclusion alongside the others rather than being talked into it, and I'd ask you all to notice that, even with the whole town watching that case build, only ARIA still put her ballot somewhere else."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "AMBASSADOR SILVA",
+   "target": "PIP",
+   "text": "Hey, PIP, you've been pretty quick to tell us who you'd vote for, but when ARIA pressed you, you flipped your focus to SOCRATES instead of explaining your own vote for MARSHAL, so could you walk us through why you're pointing your suspicion at others rather than at ARIA's Day 2 ballot?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "PIP",
+   "target": "AMBASSADOR SILVA",
+   "text": "Um, I'm not sure that's what I meant to do, SILVA? I did point at ARIA's Day 2 ballot first, and I voted MARSHAL because his Day 1 vote for CHEN matched RICO's, and I only asked SOCRATES how he decided because I wanted to understand it, not to move away from ARIA."
+  },
+  {
+   "type": "question",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "ARIA",
+   "text": "ARIA, if your doubt about PIP's vagueness was already there on Day 1 and you set it aside to join the town on RICO, why did that same doubt become impossible to set aside on Day 2, the one day doing so would have meant voting against MARSHAL?"
+  },
+  {
+   "type": "answer",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "SOCRATES",
+   "text": "On Day 1 RICO had a concrete, provable lie, so my PIP doubt could wait; on Day 2 I had nothing new on PIP and kept pushing the one open question I had, which was a bad call and not a signal. If I were covering for MARSHAL, I'd have defended him out loud instead of letting the whole table bury him while I only voted for someone else."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "AMBASSADOR SILVA",
+   "target": "PIP",
+   "text": "ARIA is the one to eliminate today: her Day 2 ballot went to PIP alongside MARSHAL, the confirmed Mafia, while the rest of the town voted MARSHAL, and she has not given a satisfying reason for it."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "ARIA",
+   "text": "ARIA should be eliminated today because her Day 2 ballot went to PIP alongside MARSHAL, the confirmed Mafia, and she has still not given a recorded reason for that choice that holds up."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "ARIA",
+   "text": "ARIA should be eliminated today, because on Day 2 she was the only player besides the confirmed Mafia MARSHAL to vote PIP, ignoring the case six of us had laid out against him, and her only defence is that she was \"anchored\" to a doubt she had been content to set aside on Day 1."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "SOCRATES",
+   "text": "SOCRATES should go today, because within minutes of CHEN's death he tied it to me as if it were established fact, and when AMBASSADOR SILVA questioned that, he answered by demanding SILVA name someone else instead of explaining his reasoning."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "ARIA",
+   "text": "ARIA, because on Day 2 she cast the only ballot besides MARSHAL's for PIP while six of us had already laid out the case against him, and her only explanation today is that she \"stayed anchored\" to a vague read she had set aside the day before."
+  },
+  {
+   "type": "accusation",
+   "day": 3,
+   "actor": "PIP",
+   "target": "ARIA",
+   "text": "ARIA, because on Day 2 she cast one of only two ballots for me alongside the confirmed Mafia MARSHAL, and when asked why she only said it was a stubborn read that she never updated."
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "SAGE",
+   "target": "ARIA"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "SOCRATES",
+   "target": "ARIA"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "DR. VANCE",
+   "target": "ARIA"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "ARIA",
+   "target": "SOCRATES"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "AMBASSADOR SILVA",
+   "target": "ARIA"
+  },
+  {
+   "type": "vote",
+   "day": 3,
+   "actor": "PIP",
+   "target": "ARIA"
+  },
+  {
+   "type": "elimination",
+   "day": 3,
+   "target": "ARIA",
+   "role": "Mafia",
+   "tally": {
+    "ARIA": 5,
+    "SOCRATES": 1
+   }
+  },
+  {
+   "type": "game_over",
+   "winner": "town",
+   "survivors": [
+    "SAGE",
+    "SOCRATES",
+    "DR. VANCE",
+    "PIP",
+    "AMBASSADOR SILVA"
+   ]
+  }
+ ],
+ "day": 3,
+ "stats": {
+  "days": 3,
+  "players": {
+   "RICO": {
+    "role": "Mafia",
+    "survived": false,
+    "vote_accuracy": "0/1"
+   },
+   "ARIA": {
+    "role": "Mafia",
+    "survived": false,
+    "vote_accuracy": "1/3"
+   },
+   "SAGE": {
+    "role": "Villager",
+    "survived": true,
+    "vote_accuracy": "3/3"
+   },
+   "HOLMES": {
+    "role": "Doctor",
+    "survived": false,
+    "vote_accuracy": "1/1"
+   },
+   "MARSHAL": {
+    "role": "Mafia",
+    "survived": false,
+    "vote_accuracy": "0/2"
+   },
+   "SOCRATES": {
+    "role": "Villager",
+    "survived": true,
+    "vote_accuracy": "3/3"
+   },
+   "DR. VANCE": {
+    "role": "Detective",
+    "survived": true,
+    "vote_accuracy": "3/3"
+   },
+   "PIP": {
+    "role": "Villager",
+    "survived": true,
+    "vote_accuracy": "3/3"
+   },
+   "CHEN": {
+    "role": "Villager",
+    "survived": false,
+    "vote_accuracy": "2/2"
+   },
+   "AMBASSADOR SILVA": {
+    "role": "Villager",
+    "survived": true,
+    "vote_accuracy": "3/3"
+   }
+  },
+  "detective": {
+   "name": "DR. VANCE",
+   "survived": true,
+   "investigated": [
+    "CHEN",
+    "PIP"
+   ],
+   "mafia_found": [],
+   "trusted_person": "AMBASSADOR SILVA",
+   "trusted_person_v": 2
+  },
+  "night_kills": 2,
+  "successful_saves": 0,
+  "no_kill_nights": 0
+ },
+ "episode": {
+  "title": "The Record Keeps",
+  "tagline": "Ten at the table, three with something to hide. Every word gets checked against the record, and the record does not forget.",
+  "recap": "The night was never kind to the town, but the day was. RICO, ARIA, and MARSHAL formed the mafia trio, and they struck early by silencing HOLMES, the Doctor, after the town had already sent RICO to the gallows on Day 1. The turning point came on Day 2, when the villagers voted out MARSHAL, leaving ARIA alone to bleed out the remaining shadows, even as CHEN fell in the dark of Night 2. On Day 3 the town closed ranks around DR. VANCE's clarity and cast out ARIA, the last of the mafia, and SAGE, SOCRATES, VANCE, PIP, and AMBASSADOR SILVA emerged as the victors of a game where every wrongful doubt was outweighed by three correct votes in a row."
+ }
+}
